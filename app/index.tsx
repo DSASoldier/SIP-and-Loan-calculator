@@ -15,7 +15,6 @@ export default function Index() {
         <Stack.Screen name="loan-calculator" component={SIPCalculator} />
         <Stack.Screen name="sip-calculator" component={LoanCalculator} />
         <Stack.Screen name="growth-chart" component={GrowthChart} />
-        
       </Stack.Navigator>
   );
 }
